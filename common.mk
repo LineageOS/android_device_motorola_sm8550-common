@@ -100,6 +100,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
+# Face unlock
+$(call soong_config_set_bool, MOTOROLA_FACE, HAS_ARCSOFT_FACE_UNLOCK, true)
+
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.face-service.motorola
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
+
 # GPS
 PRODUCT_PACKAGES += \
     gnss@2.0-base.policy \
@@ -208,6 +217,7 @@ PRODUCT_PACKAGES += \
     FrameworksResCommon \
     LineageApertureAppCommon \
     LineageSdkCommon \
+    LineageSettingsCommon \
     SystemUIResCommon \
     TelephonyResCommon \
     WifiResCommon \
