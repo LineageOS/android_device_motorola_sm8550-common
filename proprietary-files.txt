@@ -89,11 +89,8 @@ vendor/lib/rfsa/adsp/libvpt_action_recognition.so
 vendor/lib/rfsa/adsp/libworker_pool.so
 
 # Audio libraries
-vendor/lib64/hw/audio.primary.kalama.so
 vendor/lib64/libPeripheralStateUtils.so
 vendor/lib64/libadm.so
-vendor/lib64/libagm.so
-vendor/lib64/libar-pal.so
 vendor/lib64/libaualgo_ainr_component.so
 vendor/lib64/libaualgo_ainr_wrapper.so
 vendor/lib64/libaualgo_arp_component.so
@@ -102,14 +99,12 @@ vendor/lib64/libaualgo_azp_component.so
 vendor/lib64/libaualgo_azp_wrapper.so
 vendor/lib64/libaualgo_foundation.so
 vendor/lib64/libaualgo_sst_component.so
-vendor/lib64/libaudio_log_utils.so
 vendor/lib64/libdapparamstorage.so
 vendor/lib64/libext_tflite_c.so
 vendor/lib64/libmcs.so
 vendor/lib64/libpal_net_if.so
 vendor/lib64/libqtigefar.so
 vendor/lib64/libvui_dmgr_client.so
-vendor/lib64/vendor.qti.hardware.pal@1.0-impl.so
 
 # Audio misc
 vendor/etc/models/acd/event.eai
