@@ -16,6 +16,24 @@
       "message": "This belongs in hardware/motorola",
       "revId": "1a6246d0c5f373913c4f4dfc3366efe83a86ff9c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e7dafc5_4100afc1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 22176
+      },
+      "writtenOn": "2026-11-23T13:38:41Z",
+      "side": 1,
+      "message": "Yeah, I\u0027ll move it to hardware/motorola soon. Thanks for the suggestion.",
+      "parentUuid": "b8dcaaef_31b12e46",
+      "revId": "1a6246d0c5f373913c4f4dfc3366efe83a86ff9c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
