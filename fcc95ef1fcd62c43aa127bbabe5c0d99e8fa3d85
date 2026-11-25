@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9cd0dbc_68d54dc8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-11-25T17:34:53Z",
+      "side": 1,
+      "message": "Rename the overlay to reflect MotoExtTelephony.",
+      "revId": "fcc95ef1fcd62c43aa127bbabe5c0d99e8fa3d85",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
