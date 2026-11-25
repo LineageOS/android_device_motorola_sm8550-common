@@ -213,6 +213,7 @@ PRODUCT_PACKAGES += \
     FrameworksResCommon \
     LineageApertureAppCommon \
     LineageSdkCommon \
+    MotoExtTelephonyResCommon \
     SystemUIResCommon \
     TelephonyResCommon \
     WifiResCommon \
