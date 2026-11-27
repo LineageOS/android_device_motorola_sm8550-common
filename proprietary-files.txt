@@ -444,6 +444,12 @@ vendor/lib64/vendor.qti.esepowermanager@1.1.so
 product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
 product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED
 
+# Face3D
+vendor/lib64/libFace3DTA.so
+vendor/lib64/libFace3D_hlos.so
+vendor/lib64/libQ6MSFR_manager_stub.so
+vendor/lib64/libface3d_dev.so
+
 # FM
 vendor/lib64/vendor.qti.hardware.fm@1.0.so
 
