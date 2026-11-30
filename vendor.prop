@@ -237,6 +237,7 @@ vendor.qc2audio.per_frame.flac.dec.enabled=true
 vendor.qc2audio.suspend.enabled=true
 
 # Radio
+persist.vendor.data.iwlan.enable=true
 persist.vendor.data.mode=concurrent
 persist.vendor.radio.adb_log_on=0
 persist.vendor.radio.aosp_usr_pref_sel=true
