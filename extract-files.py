@@ -71,6 +71,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('sensors.moto_ext.so'),
     'vendor/etc/seccomp_policy/qwesd@2.0.policy': blob_fixup()
         .add_line_if_missing('pipe2: 1'),
+    'vendor/etc/seccomp_policy/qcrilnr@2.0.policy': blob_fixup()
+        .add_line_if_missing('execveat: 1'),
     'vendor/etc/public.libraries.txt': blob_fixup()
         .regex_replace('libqti-perfd-client.so\n', ''),
     'vendor/etc/media_codecs_kalama.xml': blob_fixup()
