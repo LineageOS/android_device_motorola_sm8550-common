@@ -145,7 +145,6 @@ Return<bool> BiometricsFingerprint::isUdfps(uint32_t) {
 }
 
 Return<void> BiometricsFingerprint::onFingerDown(uint32_t, uint32_t, float, float) {
-    std::this_thread::sleep_for(std::chrono::milliseconds(200));
     BiometricsFingerprint::enableHighBrightFod();
 
     std::thread([this]() {
