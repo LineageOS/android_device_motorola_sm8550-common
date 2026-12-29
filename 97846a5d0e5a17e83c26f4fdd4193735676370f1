@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ee04a1a_caec072d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-29T20:10:47Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_device_fairphone_FP6/+/520368",
+      "revId": "97846a5d0e5a17e83c26f4fdd4193735676370f1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
