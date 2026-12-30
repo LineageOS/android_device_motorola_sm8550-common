@@ -16,6 +16,24 @@
       "message": "You might want to pick https://review.lineageos.org/c/LineageOS/android_device_oneplus_sm8550-common/+/517263 as well.",
       "revId": "bddb8377a8e72b9ea452e972ebca2bd7d7cfc714",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e24341a2_74901d9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-12-30T14:37:23Z",
+      "side": 1,
+      "message": "Thanks Bruno, I\u0027ll add it here and test it out",
+      "parentUuid": "6ba503cd_6b0b9978",
+      "revId": "bddb8377a8e72b9ea452e972ebca2bd7d7cfc714",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
