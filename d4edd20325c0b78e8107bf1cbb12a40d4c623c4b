@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaea8f6b_e9aa2a42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-12-31T14:51:27Z",
+      "side": 1,
+      "message": "we\u0027re gonna need to push the change to lineage-24.2, please reopen",
+      "revId": "d4edd20325c0b78e8107bf1cbb12a40d4c623c4b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
