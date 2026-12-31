@@ -16,6 +16,24 @@
       "message": "Please remove one leading space from the added comment so it aligns with the bool line below.",
       "revId": "b56875514087a92eeb5b270155b4d3609ef938c0",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce01c5cf_a004949a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-12-31T14:47:38Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "b33e0dd9_37bb82c4",
+      "revId": "b56875514087a92eeb5b270155b4d3609ef938c0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
